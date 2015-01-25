@@ -1,4 +1,4 @@
-. Πρόλογος
+* Πρόλογος
 
 /Patterns of movement and flows of people, culture, goods and information mean that it is now not so much physical boundaries—the geographical distances, the seas or mountain ranges—that define a community or nation’s ‘natural limits’. Increasingly we must think in terms of communications and transport networks and of the symbolic boundaries of language and culture—the 'spaces of transmission' defined by satellite footprints or radio signals—as providing the crucial, and permeable, boundaries of our age/. (David Morley and Kevin Robins, SPACES OF IDENTITY: Global Media, Electronic Landscapes and
 Cultural Boundaries, Routledge, 1995)
