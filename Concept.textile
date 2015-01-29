@@ -64,7 +64,9 @@ h3. Διαφήμιση και Προώθηση εκδηλώσεων
 h6. Σημειώσεις
 
 fn1. David Morley and Kevin Robins, SPACES OF IDENTITY: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge, 1995
+
 fn2. ibid p23
+
 fn3. http://www.techrepublic.com/blog/web-designer/what-is-the-difference-between-responsive-vs-adaptive-web-design/
 
 h2. Βιογραφικά Συντελεστών
