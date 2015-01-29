@@ -61,6 +61,11 @@ h3. Διαφήμιση και Προώθηση εκδηλώσεων
 
 Οι εκδηλώσεις θα προβληθούν μέσω ατομικών προσκλήσεων, sms, ραδιοφώνου, με ανακοινώσεις στον τοπικό τύπο και περιοδικά, αφίσες, banners, σε διεθνείς email-lists και ιστοχώρους στο neme.org,  και με email σε άνω 2600 συνδρομητές του NeMe.
 
+
+fn1. David Morley and Kevin Robins, SPACES OF IDENTITY: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge, 1995
+fn2. ibid p23
+fn3. http://www.techrepublic.com/blog/web-designer/what-is-the-difference-between-responsive-vs-adaptive-web-design/
+
 h2. Βιογραφικά Συντελεστών
 
 Ο *Γιάννης Χρηστίδης* σπούδασε Πολιτισμική Τεχνολογία και Επικοινωνία, και απέκτησε Μεταπτυχιακό Τίτλο στον Ηχητικό Σχεδιασμό το 2006. Από τότε, ασχολείται με πολυμεσικά προϊόντα, σχεδιάζοντας ήχο για εικόνα, θέατρο ή για διαδικτυακές παραγωγές. Διδάσκει και πραγματοποιεί έρευνα στο Τεχνολογικό Πανεπιστήμιο Κύπρου από το 2009. Η ανθρωπολογική ταυτότητα που φανερώνεται στις λεπτομέρειες του ήχου στην καθημερινή ζωή, και η νοηματοδότηση αυτών από τους ανθρώπους στα πλαίσια της αίσθησης του τόπου, είναι ένα από τα κύρια ακαδημαϊκά θέματα που τον αφορούν, αφού η σε εξέλιξη διδακτορική του έρευνα εξερευνά τέτοιου είδους κοινωνικο-πολιτισμικές πτυχές της ηχητικής εμπειρίας. Κάποιες από τις πρόσφατες δουλειές του αφορούν τον ηχητικό σχεδιασμό στη βραβευμένη ταινία του Πάρη Πατσουρίδη, "Under Stress", 2011, την ηχητική εγκατάσταση "a sound-block.ed would not resonate" που παρουσιάστηκε στην έκθεση "Through the Roadblocks", 2012, και το πρώτο του μουσικό/ηχητικό του άλμπουμ "απόχη", 2013.
@@ -76,7 +81,3 @@ h2. Βιογραφικά Συντελεστών
 Ο *Γιάννης Κολακίδης* είναι αρχιτέκτονας με πτυχίο από το Architectural Association και τιμητικό δίπλωμα στο Design από το OISTAT Μόσχας. Παράλληλα με τη δουλειά του στο αρχιτεκτονικό γραφείο Κολακίδης και Συνεταίροι που συν-διευθύνει με τον αδελφό του, έχει λάβει μέρος σε εκθέσεις (σε συνεργασία με τη Ελέν Μπλακ ή σαν άτομο) όπως το Cinema Concrete, dLux Media Arts, Sydney, Australia, Festival Arts and Sciences, Theatre du Casino Grand Cercle, Aix-les-Bains, France, Medi@terra, Factory, Athens, Greece, South's International Art Biennial®, Stockholm, Sweden, ΥΚΜ, Δημοτικό Κέντρο Τεχνών Λευκωσίας, και σε συνέδρια όπως το ISEA Istanbul και το e-MobiLArt. Από το 1999-2003 διατέλεσε μέλος της συμβουλευτικής επιτροπής εικαστικών του Δήμου Λεμεσού. Από το 2007 είναι Peer reviewer για το LABs του Pomona University, Los Angeles που με τη σειρά του αποτελεί μέρος της διαδικασίας για επιλογή ακαδημαϊκών κειμένων με θέμα τη τέχνη και τεχνολογία για δημοσίευση στο Leonardo Journal του ΜΙΤ. 
 
 Το 2004 έχει ιδρύσει τον μη κερδοσκοπικό πολιτιστικό οργανισμό NeMe με την Ελέν Μπλακ και τον Κωνσταντίνο Σοφοκλέους το οποίο προεδρεύει. Για το NeMe, έχει επιμεληθεί το "The Mirror Stage", Ίδρυμα Λανίτη, 2008, και συν-επημέλισε με τη Ελέν Μπλακ το Cor Unum, National Centre of Contemporary Art, Μόσχα, 2008, ... SO NOW WHAT, Lincoln Center, Νέα Υόρκη, 2008, Margins of Time, Ίδρυμα Λανίτη, 2009, Dialogues with the machine: Cypriot video art, Sala Berlanga Circulo de Bellas Artes, Μαδρίτη, 2010, και το Q.E.D., ΤΕΠΑΚ, 2013 με τη Αγγελική Γαζί. Περαιτέρω έχει από το 1995, συντονίσει 15 άλλες πολιτιστικές εκδηλώσεις. 
-
-fn1. David Morley and Kevin Robins, SPACES OF IDENTITY: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge, 1995
-fn2. ibid p23
-fn3. http://www.techrepublic.com/blog/web-designer/what-is-the-difference-between-responsive-vs-adaptive-web-design/
