@@ -7,31 +7,24 @@ A Unix server OS with locale support
 
 Textpattern probably works on any web server that supports PHP. It is reported to work well on IIS and Lighttpd. Clean URLs are possible on those systems, with the right configuration.
 
-* Requirements for Textpattern on MacOs
+*Requirements for Textpattern on MacOs*
 
-Textpattern 4.5 requires a web server with:
-
-PHP 5.2.3+
-
-MySQL 4.1+
-
-The PHP mysql extensions
-
-The PHP XML extension and JSON extension (both included by default in PHP)
-
-Your PHP.ini file needs to contain a date.timezone setting
+— Textpattern 4.5 requires a web server with:
+— PHP 5.2.3+
+— MySQL 4.1+
+— The PHP mysql extensions
+— The PHP XML extension and JSON extension (both included by default in PHP)
+— Your PHP.ini file needs to contain a date.timezone setting
 
 In addition to the above minimum requirements, we recommend the following:
 
-PHP 5.3+, in mod_php or fastcgi mode
-
-MySQL 5
+— PHP 5.3+, in mod_php or fastcgi mode
+— MySQL 5
 
 PHP extensions:
 
-mbstring
-
-Zlib
+— mbstring
+— Zlib
 
 
 * Domain and domain name
@@ -40,4 +33,4 @@ Zlib
 
 * Mirrors
 
-2worlds.neme.org
+2worlds.neme.org/
