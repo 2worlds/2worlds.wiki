@@ -1,3 +1,3 @@
 
-* Requirements for Textile on MacOs
+* Requirements for Textpattern on MacOs
 
