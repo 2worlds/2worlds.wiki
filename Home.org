@@ -1,3 +1,4 @@
 Welcome to the 2worlds wiki!
 
-[[Concept][The concept ...]]
+* [[Concept][The concept ...]]
+* [[Tech][Tech..]]
