@@ -11,17 +11,25 @@ Textpattern probably works on any web server that supports PHP. It is reported t
 Textpattern 4.5 requires a web server with:
 
 PHP 5.2.3+
+
 MySQL 4.1+
+
 The PHP mysql extensions
+
 The PHP XML extension and JSON extension (both included by default in PHP)
+
 Your PHP.ini file needs to contain a date.timezone setting
 
 In addition to the above minimum requirements, we recommend the following:
 
 PHP 5.3+, in mod_php or fastcgi mode
+
 MySQL 5
+
 PHP extensions:
+
 mbstring
+
 Zlib
 
 
