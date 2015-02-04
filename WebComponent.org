@@ -2,6 +2,7 @@
 * Main Server
 
 Apache 1.3+ or 2.0+ with mod_rewrite
+
 A Unix server OS with locale support
 
 Textpattern probably works on any web server that supports PHP. It is reported to work well on IIS and Lighttpd. Clean URLs are possible on those systems, with the right configuration.
