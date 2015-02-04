@@ -1,5 +1,5 @@
 Welcome to the 2worlds wiki!
 
-* [[Concept][The concept ...]]
-* [[Tech][Tech..]]
-** [[WebComponent][Web Component]]
+- [[Concept][The concept ...]]
+- [[Tech][Tech..]]
+  - [[WebComponent][Web Component]]
