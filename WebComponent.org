@@ -1,3 +1,10 @@
 
+* Main Server
+
 * Requirements for Textpattern on MacOs
 
+* Domain and domain name
+
+* Mirrors
+
+- on Neme
