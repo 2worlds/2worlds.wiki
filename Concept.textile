@@ -13,9 +13,9 @@ Two worlds is an interactive installation which negotiates this very pertinent s
 
 The first graph from the United Nations portends his forecasts shows the population explosion which started with the first agricultural revolution and how it went out of control with the baby boomers (1946-64) generation.[4] Even more disturbing is the graph by mathematician John Baez which illustrates the world population in the past 11,000 years and the almost vertical rise which started at the beginning of the twentieth century.[5]
 
-The interactive installation uses _sounds_ as a carrier of messages, remembrances and emotions. It is based on sound material collected by personal interviews by the artists, recordings in diverse environments and research in various archives. The title of the project refers to the first confrontation between the points of origin and destination of migrants, and by extension to all metaphorically conflicting conditions: Dreams - actuality, home - foreign lands, past and present, as well as the social, economic and emotional contrasts and contradictions facing the immigrant.
+The interactive installation uses _sounds_ as a carrier of messages, remembrances and emotions. It is based on sound material collected by personal interviews by the artists, recordings in diverse environments and research in various archives. The title of the project refers to the first confrontation between the points of origin and destination of migrants, and by extension to all metaphorically conflicting conditions: Dreams - actuality, home - foreign lands, past and present, as well as the social, economic and emotional contrasts and contradictions faced by the immigrants. In this way, the project intends to raise and to explore the direct experiential dimensions of migration which lie beyond verbal description. Following the theories of situationism and psychogeography, the installation intends to identify connections between time and place, identity and memory, and memory-landscapes and experiences. 
 
-
+"Two Worlds", draws its inspiration from the Cypriots and the Cypriot urban reality and synthesizes voices of migrants and refugees, Cypriots and not, who are referring to the search of even a hybrid identity. The sounds are presented as a soundscape of experience in the form of an interactive but algorithmically controlled environment. The project focuses on Cyprus multilingual population and is building a (sound) community based a carefully worded art methodology. In this way it creates a 'sound dimension' of Paul Virilio's aphorism that _humanity is now defined by migration_.[6]
 
 fn1. David Morley and Kevin Robins, SPACES OF IDENTITY: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge, 1995  
 
@@ -26,3 +26,5 @@ fn3. Paul Virilio, The Futurism of the Instant: Stop-Eject, Polity Press 2010.
 fn4. http://en.wikipedia.org/wiki/World_population
 
 fn5. https://johncarlosbaez.wordpress.com/2010/08/27/this-weeks-finds-week-301/
+
+fn6. Paul Virilio, Native Land, Actes Sud/Foundation Cartier, 2009
