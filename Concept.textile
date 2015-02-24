@@ -27,7 +27,9 @@ The project comprises of the following parts
 ## Present an online version of the project
 ## offer interaction with the physical space
 ## present the artists and students supercollider workshop results
+* A workshop geared for artists and students on supercollider 
 * An open source repository at github
+* A seminar on sound art and migration at the Cyprus University of Technology
 * A concise publication with texts which analyse and expand the concept and its themes
 * An audio CD which will be made available with the publication
 
