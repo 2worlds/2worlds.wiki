@@ -63,4 +63,6 @@ h3. References from news sources February 2015
 
 ----
 
-More: [[Links-Blogroll-Related][Links, Blogroll, Related]]
+More: !http://upload.wikimedia.org/wikipedia/commons/thumb/5/56/World-Population-1800-2100.svg/450px-World-Population-1800-2100.svg.png(world population)!(Links, Blogroll, Related)!
+
+!http://upload.wikimedia.org/wikipedia/commons/thumb/5/56/World-Population-1800-2100.svg/450px-World-Population-1800-2100.svg.png(world population)!!https://www.anonimg.com/img/9f0790151b33fbbd5273701f72e5b210.jpg(world population through the ages)!
