@@ -17,6 +17,21 @@ The interactive installation uses _sounds_ as a carrier of messages, remembrance
 
 "Two Worlds", draws its inspiration from the Cypriots and the Cypriot urban reality and synthesizes voices of migrants and refugees, Cypriots and not, who are referring to the search of even a hybrid identity. The sounds are presented as a soundscape of experience in the form of an interactive but algorithmically controlled environment. The project focuses on Cyprus multilingual population and is building a (sound) community based a carefully worded art methodology. In this way it creates a 'sound dimension' of Paul Virilio's aphorism that _humanity is now defined by migration_.[6]
 
+h3. Project components
+ 
+The project comprises of the following parts
+
+* The interactive installation
+* A website in the Ionian University site which will
+## present the project's concept
+## Present an online version of the project
+## offer interaction with the physical space
+## present the artists and students supercollider workshop results
+* An open source repository at github
+* A concise publication with texts which analyse and expand the concept and its themes
+* An audio CD which will be made available with the publication
+
+
 !http://www.anony.ws/i/2015/02/23/vid_global_migration_datasheet_web-gimp3_reduced.jpg(Immigration chart)!
 Image from http://www.global-migration.info/
 
