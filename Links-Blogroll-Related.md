@@ -1,3 +1,4 @@
 
-* http://vincentmorisset.com/ Vincent Morisset: Mobile and online media interactive project.  See 
+* http://vincentmorisset.com/ Vincent Morisset: Mobile and online media interactive project.  See especially project "Just a Reflector": http://www.justareflektor.com/
 * http://en.wikipedia.org/wiki/Sleep_Dealer: "Sleep Dealer is a 2008 futuristic science fiction film directed by Alex Rivera. Sleep Dealer depicts a dystopian future to explore ways in which technology both oppresses and connects migrants.[2] A fortified wall has ended unauthorized Mexico-US immigration, but migrant workers are replaced by robots, remotely controlled by the same class of would-be emigrants. Their life force is inevitably used up, and they are discarded without medical compensation."
+* Alejandro G. Iñárritu Makes Statement On Immigration As 'Birdman' Wins Best Movie At Oscars 2015: http://www.latintimes.com/pulse/alejandro-g-inarritu-makes-statement-immigration-birdman-wins-best-movie-oscars-2015-298467
